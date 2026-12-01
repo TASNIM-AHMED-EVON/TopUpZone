@@ -14,6 +14,7 @@
 		223EFA6C30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA6B30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift */; };
 		223EFA7A30BD889C003463F3 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 223EFA7930BD889C003463F3 /* FirebaseAuth */; };
 		223EFA7C30BD889C003463F3 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 223EFA7B30BD889C003463F3 /* FirebaseFirestore */; };
+		22A1FB0130C1000000000001 /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 22A1FB0030C1000000000001 /* FirebaseFirestoreSwift */; };
 		223EFA7E30BD88ED003463F3 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA7D30BD88ED003463F3 /* GoogleService-Info.plist */; };
 		223EFA8430BD8907003463F3 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8030BD8907003463F3 /* Game.swift */; };
 		223EFA8530BD8907003463F3 /* AppUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8130BD8907003463F3 /* AppUser.swift */; };
@@ -97,6 +98,7 @@
 			files = (
 				223EFA7A30BD889C003463F3 /* FirebaseAuth in Frameworks */,
 				223EFA7C30BD889C003463F3 /* FirebaseFirestore in Frameworks */,
+				22A1FB0130C1000000000001 /* FirebaseFirestoreSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -293,6 +295,7 @@
 			packageProductDependencies = (
 				223EFA7930BD889C003463F3 /* FirebaseAuth */,
 				223EFA7B30BD889C003463F3 /* FirebaseFirestore */,
+				22A1FB0030C1000000000001 /* FirebaseFirestoreSwift */,
 			);
 			productName = TopUpZone;
 			productReference = 223EFA4B30BD8637003463F3 /* TopUpZone.app */;
@@ -774,6 +777,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
+		};
+		22A1FB0030C1000000000001 /* FirebaseFirestoreSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestoreSwift;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
