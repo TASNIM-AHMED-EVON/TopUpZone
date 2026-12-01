@@ -1,6 +1,7 @@
 import SwiftUI
 import FirebaseAuth
 import FirebaseFirestore
+import FirebaseFirestoreSwift
 
 struct CheckoutView: View {
     @EnvironmentObject var authVM: AuthViewModel
