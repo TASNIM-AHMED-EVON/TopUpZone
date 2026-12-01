@@ -1,0 +1,20 @@
+[
+  {
+    "id": "freefire",
+    "name": "Free Fire",
+    "logo": "freefire_logo",
+    "currencyName": "Diamonds"
+  },
+  {
+    "id": "pubgm",
+    "name": "PUBG Mobile",
+    "logo": "pubgm_logo",
+    "currencyName": "UC"
+  },
+  {
+    "id": "mlbb",
+    "name": "Mobile Legends",
+    "logo": "mlbb_logo",
+    "currencyName": "Diamonds"
+  }
+]

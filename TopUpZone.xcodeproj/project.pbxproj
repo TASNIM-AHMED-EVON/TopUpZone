@@ -1,0 +1,781 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		223EFA5330BD8638003463F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA5230BD8638003463F3 /* Assets.xcassets */; };
+		223EFA5630BD8638003463F3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA5530BD8638003463F3 /* Preview Assets.xcassets */; };
+		223EFA6030BD8639003463F3 /* TopUpZoneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA5F30BD8639003463F3 /* TopUpZoneTests.swift */; };
+		223EFA6A30BD8639003463F3 /* TopUpZoneUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA6930BD8639003463F3 /* TopUpZoneUITests.swift */; };
+		223EFA6C30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA6B30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift */; };
+		223EFA7A30BD889C003463F3 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 223EFA7930BD889C003463F3 /* FirebaseAuth */; };
+		223EFA7C30BD889C003463F3 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 223EFA7B30BD889C003463F3 /* FirebaseFirestore */; };
+		223EFA7E30BD88ED003463F3 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA7D30BD88ED003463F3 /* GoogleService-Info.plist */; };
+		223EFA8430BD8907003463F3 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8030BD8907003463F3 /* Game.swift */; };
+		223EFA8530BD8907003463F3 /* AppUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8130BD8907003463F3 /* AppUser.swift */; };
+		223EFA8630BD8907003463F3 /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8230BD8907003463F3 /* Order.swift */; };
+		223EFA8730BD8907003463F3 /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8330BD8907003463F3 /* Package.swift */; };
+		223EFA8B30BD891B003463F3 /* games.json in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA8930BD891B003463F3 /* games.json */; };
+		223EFA8C30BD891B003463F3 /* packages.json in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA8A30BD891B003463F3 /* packages.json */; };
+		223EFA8E30BD892C003463F3 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA8D30BD892C003463F3 /* RootView.swift */; };
+		223EFA9330BD893A003463F3 /* JSONLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA9030BD8939003463F3 /* JSONLoader.swift */; };
+		223EFA9430BD893A003463F3 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA9130BD8939003463F3 /* AuthService.swift */; };
+		223EFA9530BD893A003463F3 /* CatalogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA9230BD8939003463F3 /* CatalogStore.swift */; };
+		223EFA9730BD8946003463F3 /* TopUpZoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA9630BD8945003463F3 /* TopUpZoneApp.swift */; };
+		223EFA9930BD8960003463F3 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA9830BD8960003463F3 /* README.md */; };
+		223EFA9B30BD8970003463F3 /* firestore.rules in Resources */ = {isa = PBXBuildFile; fileRef = 223EFA9A30BD8970003463F3 /* firestore.rules */; };
+		223EFA9E30BD8996003463F3 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFA9D30BD8996003463F3 /* AuthViewModel.swift */; };
+		223EFAAD30BD89A0003463F3 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA030BD89A0003463F3 /* MainTabView.swift */; };
+		223EFAAE30BD89A0003463F3 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA230BD89A0003463F3 /* HomeView.swift */; };
+		223EFAAF30BD89A0003463F3 /* PackageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA330BD89A0003463F3 /* PackageListView.swift */; };
+		223EFAB030BD89A0003463F3 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA530BD89A0003463F3 /* LoginView.swift */; };
+		223EFAB130BD89A0003463F3 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA630BD89A0003463F3 /* SignUpView.swift */; };
+		223EFAB230BD89A0003463F3 /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAA830BD89A0003463F3 /* CheckoutView.swift */; };
+		223EFAB330BD89A0003463F3 /* OrderHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAAA30BD89A0003463F3 /* OrderHistoryView.swift */; };
+		223EFAB430BD89A0003463F3 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223EFAAC30BD89A0003463F3 /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		223EFA5C30BD8639003463F3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 223EFA4330BD8637003463F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 223EFA4A30BD8637003463F3;
+			remoteInfo = TopUpZone;
+		};
+		223EFA6630BD8639003463F3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 223EFA4330BD8637003463F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 223EFA4A30BD8637003463F3;
+			remoteInfo = TopUpZone;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		223EFA4B30BD8637003463F3 /* TopUpZone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TopUpZone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		223EFA5230BD8638003463F3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		223EFA5530BD8638003463F3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		223EFA5B30BD8639003463F3 /* TopUpZoneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TopUpZoneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		223EFA5F30BD8639003463F3 /* TopUpZoneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopUpZoneTests.swift; sourceTree = "<group>"; };
+		223EFA6530BD8639003463F3 /* TopUpZoneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TopUpZoneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		223EFA6930BD8639003463F3 /* TopUpZoneUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopUpZoneUITests.swift; sourceTree = "<group>"; };
+		223EFA6B30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopUpZoneUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		223EFA7D30BD88ED003463F3 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		223EFA8030BD8907003463F3 /* Game.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
+		223EFA8130BD8907003463F3 /* AppUser.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppUser.swift; sourceTree = "<group>"; };
+		223EFA8230BD8907003463F3 /* Order.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
+		223EFA8330BD8907003463F3 /* Package.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		223EFA8930BD891B003463F3 /* games.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = games.json; sourceTree = "<group>"; };
+		223EFA8A30BD891B003463F3 /* packages.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = packages.json; sourceTree = "<group>"; };
+		223EFA8D30BD892C003463F3 /* RootView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		223EFA9030BD8939003463F3 /* JSONLoader.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = JSONLoader.swift; sourceTree = "<group>"; };
+		223EFA9130BD8939003463F3 /* AuthService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		223EFA9230BD8939003463F3 /* CatalogStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CatalogStore.swift; sourceTree = "<group>"; };
+		223EFA9630BD8945003463F3 /* TopUpZoneApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TopUpZoneApp.swift; sourceTree = "<group>"; };
+		223EFA9830BD8960003463F3 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		223EFA9A30BD8970003463F3 /* firestore.rules */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = firestore.rules; sourceTree = "<group>"; };
+		223EFA9D30BD8996003463F3 /* AuthViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		223EFAA030BD89A0003463F3 /* MainTabView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		223EFAA230BD89A0003463F3 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		223EFAA330BD89A0003463F3 /* PackageListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PackageListView.swift; sourceTree = "<group>"; };
+		223EFAA530BD89A0003463F3 /* LoginView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		223EFAA630BD89A0003463F3 /* SignUpView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		223EFAA830BD89A0003463F3 /* CheckoutView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
+		223EFAAA30BD89A0003463F3 /* OrderHistoryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OrderHistoryView.swift; sourceTree = "<group>"; };
+		223EFAAC30BD89A0003463F3 /* ProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		223EFA4830BD8637003463F3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				223EFA7A30BD889C003463F3 /* FirebaseAuth in Frameworks */,
+				223EFA7C30BD889C003463F3 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA5830BD8639003463F3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA6230BD8639003463F3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		223EFA4230BD8637003463F3 = {
+			isa = PBXGroup;
+			children = (
+				223EFA9A30BD8970003463F3 /* firestore.rules */,
+				223EFA9830BD8960003463F3 /* README.md */,
+				223EFA4D30BD8637003463F3 /* TopUpZone */,
+				223EFA5E30BD8639003463F3 /* TopUpZoneTests */,
+				223EFA6830BD8639003463F3 /* TopUpZoneUITests */,
+				223EFA4C30BD8637003463F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		223EFA4C30BD8637003463F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA4B30BD8637003463F3 /* TopUpZone.app */,
+				223EFA5B30BD8639003463F3 /* TopUpZoneTests.xctest */,
+				223EFA6530BD8639003463F3 /* TopUpZoneUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		223EFA4D30BD8637003463F3 /* TopUpZone */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA9F30BD89A0003463F3 /* Views */,
+				223EFA9C30BD8996003463F3 /* ViewModels */,
+				223EFA9630BD8945003463F3 /* TopUpZoneApp.swift */,
+				223EFA8F30BD8939003463F3 /* Services */,
+				223EFA8D30BD892C003463F3 /* RootView.swift */,
+				223EFA8830BD891B003463F3 /* Resources */,
+				223EFA7F30BD8907003463F3 /* Models */,
+				223EFA7D30BD88ED003463F3 /* GoogleService-Info.plist */,
+				223EFA5230BD8638003463F3 /* Assets.xcassets */,
+				223EFA5430BD8638003463F3 /* Preview Content */,
+			);
+			path = TopUpZone;
+			sourceTree = "<group>";
+		};
+		223EFA5430BD8638003463F3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA5530BD8638003463F3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		223EFA5E30BD8639003463F3 /* TopUpZoneTests */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA5F30BD8639003463F3 /* TopUpZoneTests.swift */,
+			);
+			path = TopUpZoneTests;
+			sourceTree = "<group>";
+		};
+		223EFA6830BD8639003463F3 /* TopUpZoneUITests */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA6930BD8639003463F3 /* TopUpZoneUITests.swift */,
+				223EFA6B30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift */,
+			);
+			path = TopUpZoneUITests;
+			sourceTree = "<group>";
+		};
+		223EFA7F30BD8907003463F3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA8030BD8907003463F3 /* Game.swift */,
+				223EFA8130BD8907003463F3 /* AppUser.swift */,
+				223EFA8230BD8907003463F3 /* Order.swift */,
+				223EFA8330BD8907003463F3 /* Package.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		223EFA8830BD891B003463F3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA8930BD891B003463F3 /* games.json */,
+				223EFA8A30BD891B003463F3 /* packages.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		223EFA8F30BD8939003463F3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA9030BD8939003463F3 /* JSONLoader.swift */,
+				223EFA9130BD8939003463F3 /* AuthService.swift */,
+				223EFA9230BD8939003463F3 /* CatalogStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		223EFA9C30BD8996003463F3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				223EFA9D30BD8996003463F3 /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		223EFA9F30BD89A0003463F3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAA030BD89A0003463F3 /* MainTabView.swift */,
+				223EFAA130BD89A0003463F3 /* Home */,
+				223EFAA430BD89A0003463F3 /* Auth */,
+				223EFAA730BD89A0003463F3 /* Checkout */,
+				223EFAA930BD89A0003463F3 /* OrderHistory */,
+				223EFAAB30BD89A0003463F3 /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		223EFAA130BD89A0003463F3 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAA230BD89A0003463F3 /* HomeView.swift */,
+				223EFAA330BD89A0003463F3 /* PackageListView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		223EFAA430BD89A0003463F3 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAA530BD89A0003463F3 /* LoginView.swift */,
+				223EFAA630BD89A0003463F3 /* SignUpView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		223EFAA730BD89A0003463F3 /* Checkout */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAA830BD89A0003463F3 /* CheckoutView.swift */,
+			);
+			path = Checkout;
+			sourceTree = "<group>";
+		};
+		223EFAA930BD89A0003463F3 /* OrderHistory */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAAA30BD89A0003463F3 /* OrderHistoryView.swift */,
+			);
+			path = OrderHistory;
+			sourceTree = "<group>";
+		};
+		223EFAAB30BD89A0003463F3 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				223EFAAC30BD89A0003463F3 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		223EFA4A30BD8637003463F3 /* TopUpZone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 223EFA6F30BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZone" */;
+			buildPhases = (
+				223EFA4730BD8637003463F3 /* Sources */,
+				223EFA4830BD8637003463F3 /* Frameworks */,
+				223EFA4930BD8637003463F3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TopUpZone;
+			packageProductDependencies = (
+				223EFA7930BD889C003463F3 /* FirebaseAuth */,
+				223EFA7B30BD889C003463F3 /* FirebaseFirestore */,
+			);
+			productName = TopUpZone;
+			productReference = 223EFA4B30BD8637003463F3 /* TopUpZone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		223EFA5A30BD8639003463F3 /* TopUpZoneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 223EFA7230BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZoneTests" */;
+			buildPhases = (
+				223EFA5730BD8639003463F3 /* Sources */,
+				223EFA5830BD8639003463F3 /* Frameworks */,
+				223EFA5930BD8639003463F3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				223EFA5D30BD8639003463F3 /* PBXTargetDependency */,
+			);
+			name = TopUpZoneTests;
+			productName = TopUpZoneTests;
+			productReference = 223EFA5B30BD8639003463F3 /* TopUpZoneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		223EFA6430BD8639003463F3 /* TopUpZoneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 223EFA7530BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZoneUITests" */;
+			buildPhases = (
+				223EFA6130BD8639003463F3 /* Sources */,
+				223EFA6230BD8639003463F3 /* Frameworks */,
+				223EFA6330BD8639003463F3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				223EFA6730BD8639003463F3 /* PBXTargetDependency */,
+			);
+			name = TopUpZoneUITests;
+			productName = TopUpZoneUITests;
+			productReference = 223EFA6530BD8639003463F3 /* TopUpZoneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		223EFA4330BD8637003463F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1410;
+				LastUpgradeCheck = 1410;
+				TargetAttributes = {
+					223EFA4A30BD8637003463F3 = {
+						CreatedOnToolsVersion = 14.1;
+					};
+					223EFA5A30BD8639003463F3 = {
+						CreatedOnToolsVersion = 14.1;
+						TestTargetID = 223EFA4A30BD8637003463F3;
+					};
+					223EFA6430BD8639003463F3 = {
+						CreatedOnToolsVersion = 14.1;
+						TestTargetID = 223EFA4A30BD8637003463F3;
+					};
+				};
+			};
+			buildConfigurationList = 223EFA4630BD8637003463F3 /* Build configuration list for PBXProject "TopUpZone" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 223EFA4230BD8637003463F3;
+			packageReferences = (
+				223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 223EFA4C30BD8637003463F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				223EFA4A30BD8637003463F3 /* TopUpZone */,
+				223EFA5A30BD8639003463F3 /* TopUpZoneTests */,
+				223EFA6430BD8639003463F3 /* TopUpZoneUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		223EFA4930BD8637003463F3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				223EFA9930BD8960003463F3 /* README.md in Resources */,
+				223EFA8C30BD891B003463F3 /* packages.json in Resources */,
+				223EFA9B30BD8970003463F3 /* firestore.rules in Resources */,
+				223EFA5630BD8638003463F3 /* Preview Assets.xcassets in Resources */,
+				223EFA5330BD8638003463F3 /* Assets.xcassets in Resources */,
+				223EFA7E30BD88ED003463F3 /* GoogleService-Info.plist in Resources */,
+				223EFA8B30BD891B003463F3 /* games.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA5930BD8639003463F3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA6330BD8639003463F3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		223EFA4730BD8637003463F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				223EFA9E30BD8996003463F3 /* AuthViewModel.swift in Sources */,
+				223EFAB130BD89A0003463F3 /* SignUpView.swift in Sources */,
+				223EFA8730BD8907003463F3 /* Package.swift in Sources */,
+				223EFA8630BD8907003463F3 /* Order.swift in Sources */,
+				223EFA9330BD893A003463F3 /* JSONLoader.swift in Sources */,
+				223EFA8530BD8907003463F3 /* AppUser.swift in Sources */,
+				223EFAAD30BD89A0003463F3 /* MainTabView.swift in Sources */,
+				223EFA8430BD8907003463F3 /* Game.swift in Sources */,
+				223EFA9530BD893A003463F3 /* CatalogStore.swift in Sources */,
+				223EFAB030BD89A0003463F3 /* LoginView.swift in Sources */,
+				223EFAB430BD89A0003463F3 /* ProfileView.swift in Sources */,
+				223EFAB330BD89A0003463F3 /* OrderHistoryView.swift in Sources */,
+				223EFA9730BD8946003463F3 /* TopUpZoneApp.swift in Sources */,
+				223EFAAF30BD89A0003463F3 /* PackageListView.swift in Sources */,
+				223EFAAE30BD89A0003463F3 /* HomeView.swift in Sources */,
+				223EFA8E30BD892C003463F3 /* RootView.swift in Sources */,
+				223EFAB230BD89A0003463F3 /* CheckoutView.swift in Sources */,
+				223EFA9430BD893A003463F3 /* AuthService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA5730BD8639003463F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				223EFA6030BD8639003463F3 /* TopUpZoneTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		223EFA6130BD8639003463F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				223EFA6A30BD8639003463F3 /* TopUpZoneUITests.swift in Sources */,
+				223EFA6C30BD8639003463F3 /* TopUpZoneUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		223EFA5D30BD8639003463F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 223EFA4A30BD8637003463F3 /* TopUpZone */;
+			targetProxy = 223EFA5C30BD8639003463F3 /* PBXContainerItemProxy */;
+		};
+		223EFA6730BD8639003463F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 223EFA4A30BD8637003463F3 /* TopUpZone */;
+			targetProxy = 223EFA6630BD8639003463F3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		223EFA6D30BD8639003463F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		223EFA6E30BD8639003463F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		223EFA7030BD8639003463F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TopUpZone/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		223EFA7130BD8639003463F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TopUpZone/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		223EFA7330BD8639003463F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZoneTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TopUpZone.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TopUpZone";
+			};
+			name = Debug;
+		};
+		223EFA7430BD8639003463F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZoneTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TopUpZone.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TopUpZone";
+			};
+			name = Release;
+		};
+		223EFA7630BD8639003463F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZoneUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TopUpZone;
+			};
+			name = Debug;
+		};
+		223EFA7730BD8639003463F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tasnim.topupzone.TopUpZoneUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TopUpZone;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		223EFA4630BD8637003463F3 /* Build configuration list for PBXProject "TopUpZone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				223EFA6D30BD8639003463F3 /* Debug */,
+				223EFA6E30BD8639003463F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		223EFA6F30BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				223EFA7030BD8639003463F3 /* Debug */,
+				223EFA7130BD8639003463F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		223EFA7230BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZoneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				223EFA7330BD8639003463F3 /* Debug */,
+				223EFA7430BD8639003463F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		223EFA7530BD8639003463F3 /* Build configuration list for PBXNativeTarget "TopUpZoneUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				223EFA7630BD8639003463F3 /* Debug */,
+				223EFA7730BD8639003463F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		223EFA7930BD889C003463F3 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		223EFA7B30BD889C003463F3 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 223EFA7830BD889C003463F3 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 223EFA4330BD8637003463F3 /* Project object */;
+}

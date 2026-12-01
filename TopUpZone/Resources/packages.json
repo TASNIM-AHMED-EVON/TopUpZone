@@ -1,0 +1,9 @@
+[
+  { "id": "ff_100",  "gameId": "freefire", "title": "100 Diamonds",  "amount": 100,  "price": 1.20 },
+  { "id": "ff_310",  "gameId": "freefire", "title": "310 Diamonds",  "amount": 310,  "price": 3.50 },
+  { "id": "ff_520",  "gameId": "freefire", "title": "520 Diamonds",  "amount": 520,  "price": 5.80 },
+  { "id": "pubg_60", "gameId": "pubgm",    "title": "60 UC",         "amount": 60,   "price": 1.00 },
+  { "id": "pubg_300","gameId": "pubgm",    "title": "300 UC",        "amount": 300,  "price": 4.50 },
+  { "id": "mlbb_50", "gameId": "mlbb",     "title": "50 Diamonds",   "amount": 50,   "price": 1.10 },
+  { "id": "mlbb_250","gameId": "mlbb",     "title": "250 Diamonds",  "amount": 250,  "price": 4.80 }
+]
